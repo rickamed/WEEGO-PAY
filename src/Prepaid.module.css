@@ -1,0 +1,20 @@
+.wrap { max-width: 640px; }
+.actions { display: flex; gap: 10px; margin-top: 4px; }
+.payLabel { font-size: 10px; color: #415869; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px; }
+
+.utilCard { display: flex; align-items: center; gap: 14px; background: #0A1A28; border: 1px solid rgba(0,200,150,.2); border-radius: 10px; padding: 16px; margin-bottom: 18px; }
+.utilIcon { font-size: 28px; }
+.utilName { font-size: 15px; font-weight: 700; color: #E4EFF8; }
+.utilSub  { font-size: 11px; color: #415869; margin-top: 2px; }
+.utilBadge { margin-left: auto; font-size: 10px; font-weight: 700; color: #00C896; background: rgba(0,200,150,.1); padding: 3px 10px; border-radius: 4px; }
+
+.quickLabel { font-size: 10px; color: #415869; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px; }
+.quickGrid  { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.quickBtn   { background: #0D1E30; border: 1px solid #193348; border-radius: 6px; padding: 8px 14px; font-size: 12px; color: #7A9BB0; font-weight: 600; cursor: pointer; font-family: inherit; transition: all .15s; }
+.quickBtn:hover { border-color: #2A4255; color: #E4EFF8; }
+.quickSel   { border-color: #00C896 !important; color: #00C896 !important; background: rgba(0,200,150,.08) !important; }
+
+.codeBox { background: #0A1A28; border: 1px solid rgba(0,200,150,.3); border-radius: 10px; padding: 24px; margin-bottom: 16px; text-align: center; }
+.codeLabel { font-size: 10px; color: #415869; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 12px; }
+.code { font-family: 'JetBrains Mono', monospace; font-size: 26px; font-weight: 800; color: #00C896; letter-spacing: 6px; margin-bottom: 8px; }
+.codeHint { font-size: 10px; color: #415869; }

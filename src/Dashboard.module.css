@@ -1,0 +1,35 @@
+.wrap { display: flex; flex-direction: column; gap: 16px; }
+
+.kpiGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.kpi { background: #122030; border: 1px solid #193348; border-radius: 8px; padding: 16px; }
+.kpiLbl { font-size: 10px; color: #415869; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+.kpiVal { font-size: 24px; font-weight: 800; color: #E4EFF8; line-height: 1; }
+.kpiSub { font-size: 11px; color: #415869; margin-top: 6px; }
+.kpiUp  { color: #00C896; }
+
+.row { display: grid; grid-template-columns: 3fr 2fr; gap: 14px; }
+
+.barStack { display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }
+.barRow   { display: flex; align-items: center; gap: 10px; }
+.barLbl   { font-size: 11px; color: #7A9BB0; width: 90px; flex-shrink: 0; }
+.barBg    { flex: 1; background: #193348; border-radius: 2px; height: 6px; overflow: hidden; }
+.barFill  { height: 100%; border-radius: 2px; transition: width .8s ease; }
+.barVal   { font-size: 11px; color: #E4EFF8; font-weight: 700; width: 36px; text-align: right; }
+
+.ctryMinis { display: flex; gap: 8px; border-top: 1px solid #193348; padding-top: 14px; margin-top: 4px; }
+.ctryMini  { flex: 1; text-align: center; padding: 8px; background: #0A1A28; border-radius: 6px; }
+.ctryMiniName { font-size: 10px; font-weight: 700; color: #E4EFF8; margin-top: 4px; }
+.ctryMiniOps  { font-size: 9px; color: #415869; margin-top: 2px; }
+
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.table thead th { font-size: 10px; color: #415869; text-transform: uppercase; letter-spacing: .8px; padding: 0 10px 10px; text-align: left; border-bottom: 1px solid #193348; white-space: nowrap; }
+.table tbody tr { border-bottom: 1px solid #0F1E30; transition: background .1s; }
+.table tbody tr:hover { background: #0F2336; }
+.table tbody td { font-size: 12px; padding: 10px; color: #7A9BB0; white-space: nowrap; }
+.hi   { color: #E4EFF8 !important; font-weight: 500; }
+.mono { font-family: 'JetBrains Mono', monospace; font-size: 10px !important; color: #5C7A8A !important; }
+.amt  { color: #00C896 !important; font-weight: 600 !important; }
+.mut  { color: #415869; }
+.util { color: #7A9BB0; font-weight: 500; }
+.type { font-size: 10px; color: #415869; }

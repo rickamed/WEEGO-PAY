@@ -1,0 +1,26 @@
+.sidebar { width: 230px; min-width: 230px; background: #0D1E30; border-right: 1px solid #193348; display: flex; flex-direction: column; height: 100vh; overflow-y: auto; }
+
+.logo { padding: 22px 18px 16px; border-bottom: 1px solid #193348; }
+.logoMark { font-size: 21px; font-weight: 900; letter-spacing: -0.5px; color: #E4EFF8; line-height: 1; }
+.logoAcc  { color: #00C896; }
+.logoSub  { font-size: 9px; color: #2A4255; letter-spacing: 2px; text-transform: uppercase; margin-top: 4px; }
+
+.ctrySection { padding: 12px 10px; border-bottom: 1px solid #193348; }
+.ctryLabel { font-size: 9px; color: #2A4255; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700; margin-bottom: 8px; padding: 0 8px; }
+.ctryBtn { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 6px; cursor: pointer; transition: all .15s; width: 100%; background: transparent; border: none; color: #E4EFF8; font-size: 12px; font-weight: 500; }
+.ctryBtn:hover { background: #0F2336; }
+.ctrySel  { background: #132940 !important; }
+.ctryFlag { font-size: 16px; }
+.ctryName { flex: 1; text-align: left; font-size: 13px; }
+.ctryCur  { font-size: 9px; color: #415869; font-weight: 700; background: #091628; padding: 2px 6px; border-radius: 3px; }
+
+.nav { flex: 1; padding: 14px 8px; display: flex; flex-direction: column; gap: 2px; }
+.navItem { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 6px; cursor: pointer; font-size: 13px; color: #5C7A8A; transition: all .15s; border: none; background: transparent; width: 100%; text-align: left; font-weight: 500; }
+.navItem:hover:not(.navActive) { background: #0F2336; color: #8AA4B6; }
+.navActive { background: #132940; color: #00C896; }
+.navIcon { font-size: 15px; width: 18px; text-align: center; }
+
+.user { padding: 16px 14px; border-top: 1px solid #193348; display: flex; align-items: center; gap: 10px; }
+.userAvatar { width: 32px; height: 32px; border-radius: 50%; background: rgba(0,200,150,.12); border: 1.5px solid #00C896; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; color: #00C896; flex-shrink: 0; }
+.userName { font-size: 11px; font-weight: 700; color: #E4EFF8; }
+.userRole { font-size: 10px; color: #415869; margin-top: 1px; }

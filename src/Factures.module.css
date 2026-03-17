@@ -1,0 +1,12 @@
+.wrap { max-width: 640px; }
+.form { display: flex; flex-direction: column; gap: 0; }
+.actions { display: flex; gap: 10px; margin-top: 4px; }
+.payLabel { font-size: 10px; color: #415869; text-transform: uppercase; letter-spacing: 1px; font-weight: 700; margin-bottom: 10px; }
+
+.demoBox { margin-top: 24px; padding: 16px; background: #0A1A28; border-radius: 8px; border: 1px solid #193348; }
+.demoTitle { font-size: 10px; color: #415869; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; font-weight: 700; }
+.demoRow { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; flex-wrap: wrap; }
+.demoUtil { font-size: 12px; color: #7A9BB0; font-weight: 600; }
+.demoContract { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #00C896; cursor: pointer; background: rgba(0,200,150,.08); padding: 2px 8px; border-radius: 4px; border: 1px solid rgba(0,200,150,.2); transition: background .15s; }
+.demoContract:hover { background: rgba(0,200,150,.15); }
+.demoHint { font-size: 10px; color: #2A4255; }

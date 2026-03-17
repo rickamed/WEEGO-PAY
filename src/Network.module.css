@@ -1,0 +1,39 @@
+.wrap { display: flex; flex-direction: column; gap: 16px; }
+
+.tierGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.tierCard { background: #122030; border: 1px solid #193348; border-radius: 10px; padding: 18px; }
+.tierNum  { font-size: 36px; font-weight: 900; line-height: 1; margin-bottom: 6px; }
+.tierLbl  { font-size: 14px; font-weight: 700; color: #E4EFF8; margin-bottom: 3px; }
+.tierSub  { font-size: 11px; color: #415869; margin-bottom: 14px; }
+.tierBar  { height: 4px; border-radius: 2px; overflow: hidden; }
+.tierBarFill { height: 100%; border-radius: 2px; transition: width .8s ease; }
+
+.tabs { display: flex; gap: 4px; }
+.tab  { padding: 7px 16px; border-radius: 6px; font-size: 12px; font-weight: 600; cursor: pointer; border: 1px solid #193348; background: transparent; color: #5C7A8A; font-family: inherit; transition: all .15s; }
+.tab:hover { border-color: #2A4255; color: #8AA4B6; }
+.tabOn { background: rgba(0,200,150,.08); border-color: #00C896; color: #00C896; }
+
+.agentList { display: flex; flex-direction: column; }
+.agentRow  { display: flex; align-items: center; gap: 14px; padding: 12px 0; border-bottom: 1px solid #0F1E30; }
+.agentRow:last-child { border-bottom: none; }
+.agentAva  { width: 36px; height: 36px; border-radius: 50%; background: rgba(0,200,150,.1); border: 1.5px solid rgba(0,200,150,.3); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; color: #00C896; flex-shrink: 0; }
+.agentInfo { flex: 1; min-width: 0; }
+.agentName { font-size: 13px; font-weight: 600; color: #E4EFF8; }
+.agentRole { font-size: 11px; color: #415869; margin-top: 2px; }
+.agentStats { text-align: right; }
+.agentTxns { font-size: 13px; font-weight: 700; color: #E4EFF8; }
+.agentVol  { font-size: 10px; color: #415869; margin-top: 2px; }
+.agentStatus { margin-left: 8px; }
+
+.geoGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.geoFlag { font-size: 36px; margin-bottom: 8px; }
+.geoName { font-size: 16px; font-weight: 800; color: #E4EFF8; margin-bottom: 14px; }
+.geoItems { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+.geoItem  { display: flex; justify-content: space-between; align-items: center; }
+.geoLbl   { font-size: 11px; color: #415869; }
+.geoVal   { font-size: 12px; font-weight: 700; color: #E4EFF8; }
+.geoUtils { display: flex; flex-direction: column; gap: 6px; margin-bottom: 14px; border-top: 1px solid #193348; padding-top: 12px; }
+.geoUtil  { display: flex; align-items: center; gap: 8px; font-size: 12px; color: #7A9BB0; }
+.geoUtilSub { font-size: 10px; color: #415869; margin-left: auto; }
+.geoPays  { display: flex; flex-wrap: wrap; gap: 6px; border-top: 1px solid #193348; padding-top: 12px; }
+.geoPayBadge { font-size: 10px; font-weight: 800; padding: 3px 8px; border-radius: 4px; }
